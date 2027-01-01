@@ -1,0 +1,537 @@
+# Replicate this UI component
+
+Source page: https://brisa-hvac.framer.website/home-2
+Component: <div class="framer-wud91e"> — rendered size 1409×449px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<div class="framer-wud91e" data-framer-name="Content" bis_skin_checked="1">
+  <div class="framer-1ciwrqw" data-framer-appear-id="1ciwrqw" data-framer-name="Intro" bis_skin_checked="1" style="opacity: 1; transform: none; will-change: transform;">
+    <div class="framer-8j54wd" data-framer-name="Title" bis_skin_checked="1">
+      <div class="framer-1e6f44x" data-border="true" data-framer-name="Rating Pill" bis_skin_checked="1">
+        <svg class="framer-YnhV6 framer-81ortb" role="presentation" viewBox="0 0 24 24">
+          <use href="#2930526878"></use>
+        </svg>
+        <div class="framer-17amvu5" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none;">
+          <p class="framer-text framer-styles-preset-ptwhwu" data-styles-preset="DDhZpwF1X" dir="auto" style="--framer-text-color: var(--token-gFCjdObmW);">
+            <span class="framer-text" style="--framer-text-color: var(--token-gFCjdObmW);">4.9 · 1,280 Google reviews</span>
+          </p>
+        </div>
+      </div>
+      <div class="framer-wamg35" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none;">
+        <h1 class="framer-text framer-styles-preset-1255xql" data-styles-preset="b5SR2kzp8" dir="auto" style="--framer-text-alignment: left; --framer-text-color: var(--token-hTO6E1rtW);"></h1>
+        <h1 class="framer-text framer-styles-preset-1255xql" data-styles-preset="b5SR2kzp8" dir="auto" style="--framer-text-alignment: left; --framer-text-color: var(--token-hTO6E1rtW);">
+          <span class="framer-text" style="--framer-text-color: var(--token-hTO6E1rtW);">Heating & cooling help in Denver.</span>
+          <span class="framer-text" style="--framer-text-color: var(--token-UMkRgOb8L);">What do you need?</span>
+        </h1>
+      </div>
+    </div>
+    <div class="framer-1473t61-container" bis_skin_checked="1">
+      <a class="framer-iHUYE framer-TBrB2 framer-1bx0vlc framer-v-1bx0vlc framer-qtqnv7" data-framer-name="Primary" data-highlight="true" href="tel:+13035550148" target="_blank" tabindex="0" style="--border-bottom-width: 0px; --border-color: rgba(0, 0, 0, 0); --border-left-width: 0px; --border-right-width: 0px; --border-style: solid; --border-top-width: 0px; background-color: var(--token-UMkRgOb8L, rgb(218, 104, 40)); border-radius: 999px; opacity: 1;">
+        <div class="framer-gx7eqv" data-framer-name="Icon Circle" bis_skin_checked="1" style="background-color: var(--token-eaCuugw7P); border-radius: 999px; opacity: 1;">
+          <div class="framer-k7f4ip-container" bis_skin_checked="1" style="opacity: 1;">
+            <div bis_skin_checked="1" style="display: contents;">
+              <svg xmlns="http://www.w3.org/2000/svg" focusable="false" viewBox="0 0 24 24" color="var(--token-btEl7gVzU, rgb(36, 61, 75))" style="user-select: none; width: 100%; height: 100%; display: inline-block; fill: var(--token-btEl7gVzU, rgb(36, 61, 75)); flex-shrink: 0;">
+                <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="framer-is7dc7" data-framer-name="Label" bis_skin_checked="1" style="opacity: 1;">
+          <div class="framer-am9xpr" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="--extracted-1w3ko1f: var(--token-hTO6E1rtW); --extracted-r6o4lv: var(--token-hTO6E1rtW); transform: none; opacity: 1;">
+            <p class="framer-text framer-styles-preset-1g2lq0e" data-styles-preset="f88Ut2uz2" dir="auto" style="--framer-text-color: var(--extracted-r6o4lv, var(--token-hTO6E1rtW));">
+              <span class="framer-text" style="--framer-text-color: var(--extracted-1w3ko1f, var(--token-hTO6E1rtW));">Call 24/7 · (303) 555-0148</span>
+            </p>
+          </div>
+        </div>
+      </a>
+    </div>
+    <div class="framer-dfh0ur" data-framer-name="Trust Row" bis_skin_checked="1">
+      <div class="framer-k6s4vp" data-framer-name="Item" bis_skin_checked="1">
+        <svg class="framer-fmMdU framer-xx3n9r" role="presentation" viewBox="0 0 24 24">
+          <use href="#1964567075"></use>
+        </svg>
+        <div class="framer-1jdfx84" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none;">
+          <p class="framer-text framer-styles-preset-ptwhwu" data-styles-preset="DDhZpwF1X" dir="auto" style="--framer-text-color: var(--token-hTO6E1rtW);">
+            <span class="framer-text" style="--framer-text-color: var(--token-hTO6E1rtW);">Licensed & insured</span>
+          </p>
+        </div>
+      </div>
+      <div class="framer-1czwvju hidden-1bb53hd" data-framer-name="Divider" bis_skin_checked="1"></div>
+      <div class="framer-1e1mj2m" data-framer-name="Item" bis_skin_checked="1">
+        <svg class="framer-bRpEP framer-1in5jhu" role="presentation" viewBox="0 0 24 24">
+          <use href="#1943853474"></use>
+        </svg>
+        <div class="framer-1xskfu" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none;">
+          <p class="framer-text framer-styles-preset-ptwhwu" data-styles-preset="DDhZpwF1X" dir="auto" style="--framer-text-color: var(--token-hTO6E1rtW);">
+            <span class="framer-text" style="--framer-text-color: var(--token-hTO6E1rtW);">Upfront, flat-rate pricing</span>
+          </p>
+        </div>
+      </div>
+      <div class="framer-um1fb8 hidden-1bb53hd" data-framer-name="Divider" bis_skin_checked="1"></div>
+      <div class="framer-ag13a8" data-framer-name="Item" bis_skin_checked="1">
+        <svg class="framer-7ihGz framer-7arc14" role="presentation" viewBox="0 0 24 24">
+          <use href="#4175524542"></use>
+        </svg>
+        <div class="framer-wfbjrh" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none;">
+          <p class="framer-text framer-styles-preset-ptwhwu" data-styles-preset="DDhZpwF1X" dir="auto" style="--framer-text-color: var(--token-hTO6E1rtW);">
+            <span class="framer-text" style="--framer-text-color: var(--token-hTO6E1rtW);">Free in-home estimates</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="framer-n9blmb" data-framer-appear-id="n9blmb" data-framer-name="Split Cards" bis_skin_checked="1" style="opacity: 1; transform: none; will-change: transform;">
+    <div class="framer-vfg18b-container" bis_skin_checked="1">
+      <a class="framer-gdtk3 framer-34IA7 framer-qocF7 framer-nezkiw framer-v-nezkiw framer-rv6ky0" data-framer-name="Default" href="tel:+13035550148" target="_blank" style="background-color: var(--token-eaCuugw7P); width: 100%; opacity: 1;">
+        <div class="framer-9huqbq" data-framer-name="Icon" bis_skin_checked="1" style="background-color: var(--token-Q7_vj7ZgN); border-radius: 999px; opacity: 1;">
+          <svg class="framer-NV7lU framer-kw3y7i" role="presentation" viewBox="0 0 24 24" style="--1m6trwb: 0; --21h8s6: var(--token-UMkRgOb8L); --pgex8v: 1.5; opacity: 1;">
+            <use href="#1476302341"></use>
+          </svg>
+        </div>
+        <div class="framer-14guf9n" data-framer-name="Text" bis_skin_checked="1" style="opacity: 1;">
+          <div class="framer-luj74r" data-framer-name="Title" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+            <h3 class="framer-text framer-styles-preset-d4cb8c" data-styles-preset="FoUO9cXHW" dir="auto">I need a repair</h3>
+          </div>
+          <div class="framer-1y454mq" data-framer-name="Detail" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+            <p class="framer-text framer-styles-preset-ptwhwu" data-styles-preset="DDhZpwF1X" dir="auto">No heat or no cool? Talk to a technician now.</p>
+          </div>
+        </div>
+        <div class="framer-1p5sl9h" data-framer-name="Arrow Circle" bis_skin_checked="1" style="background-color: var(--token-btEl7gVzU); border-radius: 999px; opacity: 1;">
+          <div class="framer-wty56q-container" bis_skin_checked="1" style="opacity: 1;">
+            <div bis_skin_checked="1" style="display: contents;">
+              <svg xmlns="http://www.w3.org/2000/svg" focusable="false" viewBox="0 0 24 24" color="var(--token-eaCuugw7P)" style="user-select: none; width: 100%; height: 100%; display: inline-block; fill: var(--token-eaCuugw7P); flex-shrink: 0;">
+                <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </a>
+    </div>
+    <div class="framer-k2bwjd" data-framer-name="Divider" bis_skin_checked="1"></div>
+    <div class="framer-2fu4bt-container" bis_skin_checked="1">
+      <a class="framer-gdtk3 framer-34IA7 framer-qocF7 framer-nezkiw framer-v-nezkiw framer-rv6ky0" data-framer-name="Default" href="https://brisa-hvac.framer.website/contact" style="background-color: var(--token-eaCuugw7P); width: 100%; opacity: 1;">
+        <div class="framer-9huqbq" data-framer-name="Icon" bis_skin_checked="1" style="background-color: var(--token-Q7_vj7ZgN); border-radius: 999px; opacity: 1;">
+          <svg class="framer-m8Hh1 framer-kw3y7i" role="presentation" viewBox="0 0 24 24" style="--1m6trwb: 0; --21h8s6: var(--token-UMkRgOb8L); --pgex8v: 1.5; opacity: 1;">
+            <use href="#88840897"></use>
+          </svg>
+        </div>
+        <div class="framer-14guf9n" data-framer-name="Text" bis_skin_checked="1" style="opacity: 1;">
+          <div class="framer-luj74r" data-framer-name="Title" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+            <h3 class="framer-text framer-styles-preset-d4cb8c" data-styles-preset="FoUO9cXHW" dir="auto">I need maintenance</h3>
+          </div>
+          <div class="framer-1y454mq" data-framer-name="Detail" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+            <p class="framer-text framer-styles-preset-ptwhwu" data-styles-preset="DDhZpwF1X" dir="auto">Book a seasonal tune-up in under a minute.</p>
+          </div>
+        </div>
+        <div class="framer-1p5sl9h" data-framer-name="Arrow Circle" bis_skin_checked="1" style="background-color: var(--token-btEl7gVzU); border-radius: 999px; opacity: 1; will-change: auto;">
+          <div class="framer-wty56q-container" bis_skin_checked="1" style="opacity: 1;">
+            <div bis_skin_checked="1" style="display: contents;">
+              <svg xmlns="http://www.w3.org/2000/svg" focusable="false" viewBox="0 0 24 24" color="var(--token-eaCuugw7P)" style="user-select: none; width: 100%; height: 100%; display: inline-block; fill: var(--token-eaCuugw7P); flex-shrink: 0;">
+                <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </a>
+    </div>
+    <div class="framer-owu38x" data-framer-name="Divider" bis_skin_checked="1"></div>
+    <div class="framer-au4yo7-container" bis_skin_checked="1">
+      <a class="framer-gdtk3 framer-34IA7 framer-qocF7 framer-nezkiw framer-v-nezkiw framer-rv6ky0" data-framer-name="Default" href="#estimate" style="background-color: var(--token-eaCuugw7P); width: 100%; opacity: 1;">
+        <div class="framer-9huqbq" data-framer-name="Icon" bis_skin_checked="1" style="background-color: var(--token-Q7_vj7ZgN); border-radius: 999px; opacity: 1;">
+          <svg class="framer-OJB6P framer-kw3y7i" role="presentation" viewBox="0 0 24 24" style="--1m6trwb: 0; --21h8s6: var(--token-UMkRgOb8L); --pgex8v: 1.5; opacity: 1;">
+            <use href="#1695347308"></use>
+          </svg>
+        </div>
+        <div class="framer-14guf9n" data-framer-name="Text" bis_skin_checked="1" style="opacity: 1;">
+          <div class="framer-luj74r" data-framer-name="Title" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+            <h3 class="framer-text framer-styles-preset-d4cb8c" data-styles-preset="FoUO9cXHW" dir="auto">I need a new system</h3>
+          </div>
+          <div class="framer-1y454mq" data-framer-name="Detail" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+            <p class="framer-text framer-styles-preset-ptwhwu" data-styles-preset="DDhZpwF1X" dir="auto">Get a free in-home estimate and financing options.</p>
+          </div>
+        </div>
+        <div class="framer-1p5sl9h" data-framer-name="Arrow Circle" bis_skin_checked="1" style="background-color: var(--token-btEl7gVzU); border-radius: 999px; opacity: 1; will-change: auto;">
+          <div class="framer-wty56q-container" bis_skin_checked="1" style="opacity: 1;">
+            <div bis_skin_checked="1" style="display: contents;">
+              <svg xmlns="http://www.w3.org/2000/svg" focusable="false" viewBox="0 0 24 24" color="var(--token-eaCuugw7P)" style="user-select: none; width: 100%; height: 100%; display: inline-block; fill: var(--token-eaCuugw7P); flex-shrink: 0;">
+                <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+:root {
+  --framer-font-family-preview: ;
+  --framer-blockquote-font-family: ;
+  --framer-font-family: ;
+  --framer-font-style-preview: ;
+  --framer-blockquote-font-style: ;
+  --framer-font-style: ;
+  --framer-font-weight-preview: ;
+  --framer-blockquote-font-weight: ;
+  --framer-font-weight: ;
+  --framer-blockquote-text-color: ;
+  --framer-text-color: ;
+  --framer-blockquote-font-size: ;
+  --framer-font-size: ;
+  --framer-font-size-scale: ;
+  --framer-blockquote-letter-spacing: ;
+  --framer-letter-spacing: ;
+  --framer-blockquote-text-transform: ;
+  --framer-text-transform: ;
+  --framer-blockquote-text-decoration: ;
+  --framer-text-decoration: ;
+  --framer-blockquote-text-decoration-style: ;
+  --framer-text-decoration-style: ;
+  --framer-blockquote-text-decoration-color: ;
+  --framer-text-decoration-color: ;
+  --framer-blockquote-text-decoration-thickness: ;
+  --framer-text-decoration-thickness: ;
+  --framer-blockquote-text-decoration-skip-ink: ;
+  --framer-text-decoration-skip-ink: ;
+  --framer-blockquote-text-decoration-offset: ;
+  --framer-text-decoration-offset: ;
+  --framer-blockquote-line-height: ;
+  --framer-line-height: ;
+  --framer-blockquote-text-alignment: ;
+  --framer-text-alignment: ;
+  --framer-text-stroke-width: ;
+  --framer-text-stroke-color: ;
+  --framer-font-open-type-features: ;
+  --framer-font-variation-axes-preview: ;
+  --framer-font-variation-axes: ;
+  --framer-text-wrap-override: ;
+  --framer-text-wrap: ;
+  --framer-blockquote-text-background-color: ;
+  --framer-text-background-color: ;
+  --framer-blockquote-text-background-radius: ;
+  --framer-text-background-radius: ;
+  --framer-blockquote-text-background-corner-shape: ;
+  --framer-text-background-corner-shape: ;
+  --framer-blockquote-text-background-padding: ;
+  --framer-text-background-padding: ;
+  --framer-blockquote-paragraph-spacing: ;
+  --framer-paragraph-spacing: ;
+  --overflow-clip-fallback: ;
+  --framer-will-change-override: none;
+  --token-gFCjdObmW: #1e3a4c;
+  --framer-icon-mask: ;
+  --token-xOwH7WsJI: #4b5563;
+  --framer-will-change-effect-override: ;
+  --token-Fw9uXaaxt: #243d4b1f;
+  --token-eaCuugw7P: #fff;
+  --token-LA8xs7mfc: #d98b50;
+  --token-hTO6E1rtW: #fff;
+  --token-do6EYEoZx: #ffffff29;
+  --token-iu6t4el50: #1118270f;
+  --token-zqMAucsIC: #1118271a;
+  --border-top-width: ;
+  --border-right-width: ;
+  --border-bottom-width: ;
+  --border-left-width: ;
+  --border-color: ;
+  --border-style: ;
+  --framer-blockquote-text-color-rgb: ;
+  --framer-text-color-rgb: ;
+  --framer-text-stroke-color-rgb: ;
+  --text-truncation-display-inline-for-safari-16: ;
+  --text-truncation-line-break-for-safari-16: ;
+}
+
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+h1, h2, h3, h4, h5, h6, p, figure { margin: 0px; }
+[data-framer-component-type] { position: absolute; }
+[data-framer-component-type="RichTextContainer"] { --framer-text-fill-shadow: initial; --framer-text-fill-text-shadow: initial; outline: none; flex-direction: column; flex-shrink: 0; justify-content: flex-start; display: flex; }
+p.framer-text, div.framer-text, figure.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, ol.framer-text, ul.framer-text { margin: 0px; padding: 0px; }
+p.framer-text, div.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, li.framer-text, ol.framer-text, ul.framer-text, mark.framer-text, span.framer-text:not([data-text-fill]) { font-family: var(--framer-font-family-preview,var(--framer-blockquote-font-family,var(--framer-font-family,Inter, Inter Placeholder, sans-serif))); font-style: var(--framer-font-style-preview,var(--framer-blockquote-font-style,var(--framer-font-style,normal))); font-weight: var(--framer-font-weight-preview,var(--framer-blockquote-font-weight,var(--framer-font-weight,400))); color: var(--framer-blockquote-text-color,var(--framer-text-color,#000)); font-size: calc(var(--framer-blockquote-font-size,var(--framer-font-size,16px)) * var(--framer-font-size-scale,1)); letter-spacing: var(--framer-blockquote-letter-spacing,var(--framer-letter-spacing,0)); text-transform: var(--framer-blockquote-text-transform,var(--framer-text-transform,none)); text-decoration-line: var(--framer-blockquote-text-decoration,var(--framer-text-decoration,initial)); text-decoration-style: var(--framer-blockquote-text-decoration-style,var(--framer-text-decoration-style,initial)); text-decoration-color: var(--framer-blockquote-text-decoration-color,var(--framer-text-decoration-color,initial)); text-decoration-thickness: var(--framer-blockquote-text-decoration-thickness,var(--framer-text-decoration-thickness,initial)); text-decoration-skip-ink: var(--framer-blockquote-text-decoration-skip-ink,var(--framer-text-decoration-skip-ink,initial)); text-underline-offset: var(--framer-blockquote-text-decoration-offset,var(--framer-text-decoration-offset,initial)); line-height: var(--framer-blockquote-line-height,var(--framer-line-height,1.2em)); text-align: var(--framer-blockquote-text-alignment,var(--framer-text-alignment,start)); -webkit-text-stroke-width: var(--framer-text-stroke-width,initial); -webkit-text-stroke-color: var(--framer-text-stroke-color,initial); font-feature-settings: var(--framer-font-open-type-features,initial); font-variation-settings: var(--framer-font-variation-axes-preview,var(--framer-font-variation-axes,normal)); text-wrap: var(--framer-text-wrap-override,var(--framer-text-wrap)); }
+mark.framer-text, p.framer-text, div.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, li.framer-text, ol.framer-text, ul.framer-text { background-color: var(--framer-blockquote-text-background-color,var(--framer-text-background-color,initial)); border-radius: var(--framer-blockquote-text-background-radius,var(--framer-text-background-radius,initial)); corner-shape: var(--framer-blockquote-text-background-corner-shape,var(--framer-text-background-corner-shape,initial)); padding: var(--framer-blockquote-text-background-padding,var(--framer-text-background-padding,initial)); }
+p.framer-text:not(:first-child), div.framer-text:not(:first-child), h1.framer-text:not(:first-child), h2.framer-text:not(:first-child), h3.framer-text:not(:first-child), h4.framer-text:not(:first-child), h5.framer-text:not(:first-child), h6.framer-text:not(:first-child), ol.framer-text:not(:first-child), ul.framer-text:not(:first-child), blockquote.framer-text:not(:first-child), table.framer-text:not(:first-child), figure.framer-text:not(:first-child), .framer-image.framer-text:not(:first-child) { margin-top: var(--framer-blockquote-paragraph-spacing,var(--framer-paragraph-spacing,0)); }
+.framer-iHUYE.framer-qtqnv7, .framer-iHUYE .framer-qtqnv7 { display: block; }
+.framer-iHUYE.framer-1bx0vlc { cursor: pointer; height: 52px; overflow: var(--overflow-clip-fallback,clip); will-change: var(--framer-will-change-override,transform); flex-flow: row; place-content: center; align-items: center; gap: 0px; width: min-content; padding: 6px; text-decoration: none; display: flex; position: relative; }
+.framer-iHUYE .framer-gx7eqv { flex-flow: row; flex: 0 0 auto; place-content: center flex-end; align-items: center; gap: 0px; width: 40px; height: 40px; padding: 0px 10px 0px 0px; display: flex; position: absolute; top: 6px; left: 6px; }
+.framer-iHUYE .framer-k7f4ip-container { z-index: 1; flex: 0 0 auto; width: 20px; height: 20px; position: relative; }
+.framer-iHUYE .framer-is7dc7 { flex-flow: row; flex: 0 0 auto; place-content: center; align-items: center; gap: 0px; width: min-content; height: 40px; padding: 0px 18px 0px 58px; display: flex; position: relative; }
+.framer-iHUYE .framer-am9xpr { white-space: pre; flex: 0 0 auto; width: auto; height: auto; position: relative; }
+.framer-kz06s .framer-styles-preset-1255xql:not(.rich-text-wrapper), .framer-kz06s .framer-styles-preset-1255xql.rich-text-wrapper h1 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 70px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 60, "wght" 700, "SOFT" 0, "WONK" 0; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -.02em; --framer-line-height: 1.15em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+.framer-YnhV6 { aspect-ratio: 1 / 1; mask: var(--framer-icon-mask); width: 24px; display: block; }
+.framer-7ihGz, .framer-lgyKf { aspect-ratio: 1 / 1; mask: var(--framer-icon-mask); width: 24px; display: block; }
+.framer-YlwF8, .framer-afvkd, .framer-T3HtD, .framer-In32S, .framer-30Bgq, .framer-NV7lU, .framer-g7Gzw { aspect-ratio: 1 / 1; mask: var(--framer-icon-mask); width: 24px; display: block; }
+.framer-m8Hh1, .framer-ui1Fd, .framer-JrhtI { aspect-ratio: 1 / 1; mask: var(--framer-icon-mask); width: 24px; display: block; }
+.framer-TBrB2 .framer-styles-preset-1g2lq0e:not(.rich-text-wrapper), .framer-TBrB2 .framer-styles-preset-1g2lq0e.rich-text-wrapper p { --framer-font-family: "Inter Variable", "Inter Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 15, "wght" 600; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+.framer-qocF7 .framer-styles-preset-ptwhwu:not(.rich-text-wrapper), .framer-qocF7 .framer-styles-preset-ptwhwu.rich-text-wrapper p { --framer-font-family: "Inter Variable", "Inter Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 13px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 14, "wght" 500; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-xOwH7WsJI); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+.framer-34IA7 .framer-styles-preset-d4cb8c:not(.rich-text-wrapper), .framer-34IA7 .framer-styles-preset-d4cb8c.rich-text-wrapper h3 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 20px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 20, "wght" 700; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.3em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+.framer-fmMdU { aspect-ratio: 1 / 1; display: block; mask: var(--framer-icon-mask); width: 24px; }
+.framer-bRpEP { aspect-ratio: 1 / 1; display: block; mask: var(--framer-icon-mask); width: 24px; }
+.framer-gdtk3.framer-rv6ky0, .framer-gdtk3 .framer-rv6ky0 { display: block; }
+.framer-gdtk3.framer-nezkiw { place-content: center flex-start; align-items: center; cursor: pointer; display: flex; flex-flow: row; gap: 16px; height: min-content; padding: 18px 0px; position: relative; text-decoration: none; width: 360px; }
+.framer-gdtk3 .framer-9huqbq { place-content: center; align-items: center; display: flex; flex: 0 0 auto; flex-flow: row; gap: 0px; height: 44px; padding: 0px; position: relative; width: 44px; }
+.framer-gdtk3 .framer-kw3y7i { flex: 0 0 auto; height: auto; position: relative; width: 22px; }
+.framer-gdtk3 .framer-14guf9n { place-content: flex-start; align-items: flex-start; display: flex; flex: 1 0 0px; flex-flow: column; gap: 4px; height: min-content; padding: 0px; position: relative; width: 1px; }
+.framer-gdtk3 .framer-luj74r, .framer-gdtk3 .framer-1y454mq { flex: 0 0 auto; height: auto; position: relative; white-space: pre-wrap; width: 100%; word-break: break-word; overflow-wrap: break-word; }
+.framer-gdtk3 .framer-1p5sl9h { place-content: center; align-items: center; display: flex; flex: 0 0 auto; flex-flow: row; gap: 0px; height: 40px; padding: 0px; position: relative; width: 40px; }
+.framer-gdtk3 .framer-wty56q-container { flex: 0 0 auto; height: 20px; position: relative; width: 20px; }
+.framer-34IA7 .framer-styles-preset-d4cb8c:not(.rich-text-wrapper), .framer-34IA7 .framer-styles-preset-d4cb8c.rich-text-wrapper h3 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: 'blwf' on, 'cv03' on, 'cv04' on, 'cv09' on, 'cv11' on; --framer-font-size: 20px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 20, "wght" 700; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.3em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+.framer-qocF7 .framer-styles-preset-ptwhwu:not(.rich-text-wrapper), .framer-qocF7 .framer-styles-preset-ptwhwu.rich-text-wrapper p { --framer-font-family: "Inter Variable", "Inter Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: 'blwf' on, 'cv03' on, 'cv04' on, 'cv09' on, 'cv11' on; --framer-font-size: 13px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 14, "wght" 500; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-xOwH7WsJI); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+.framer-OJB6P { aspect-ratio: 1 / 1; display: block; mask: var(--framer-icon-mask); width: 24px; }
+.framer-TBrB2 .framer-styles-preset-1g2lq0e:not(.rich-text-wrapper), .framer-TBrB2 .framer-styles-preset-1g2lq0e.rich-text-wrapper p { --framer-font-family: "Inter Variable", "Inter Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: 'blwf' on, 'cv03' on, 'cv04' on, 'cv09' on, 'cv11' on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 15, "wght" 600; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+.framer-JrOjk .framer-wud91e { place-content: flex-end space-between; align-items: flex-end; display: flex; flex: 0 0 auto; flex-flow: row; height: min-content; max-width: 1440px; padding: 0px; position: relative; width: 100%; z-index: 1; }
+.framer-JrOjk .framer-1ciwrqw { place-content: flex-start; align-items: flex-start; display: flex; flex: 0 0 auto; flex-flow: column; gap: 32px; height: min-content; padding: 0px; position: relative; width: 55%; will-change: var(--framer-will-change-effect-override, transform); }
+.framer-JrOjk .framer-8j54wd { place-content: flex-start; align-items: flex-start; display: flex; flex: 0 0 auto; flex-flow: column; gap: 20px; height: min-content; padding: 0px; position: relative; width: 100%; }
+.framer-JrOjk .framer-1e6f44x { --border-bottom-width: 1px; --border-color: var(--token-Fw9uXaaxt); --border-left-width: 1px; --border-right-width: 1px; --border-style: solid; --border-top-width: 1px; place-content: center flex-start; align-items: center; background-color: var(--token-eaCuugw7P); border-radius: 999px; display: flex; flex: 0 0 auto; flex-flow: row; gap: 8px; height: min-content; padding: 6px 14px 6px 10px; position: relative; width: min-content; }
+.framer-JrOjk .framer-81ortb { --1m6trwb: 1; --21h8s6: var(--token-LA8xs7mfc); --pgex8v: 1.5; flex: 0 0 auto; height: auto; position: relative; width: 16px; }
+.framer-JrOjk .framer-17amvu5, .framer-JrOjk .framer-1jdfx84, .framer-JrOjk .framer-1xskfu, .framer-JrOjk .framer-wfbjrh, .framer-JrOjk .framer-9if1ie { flex: 0 0 auto; height: auto; position: relative; white-space: pre; width: auto; }
+.framer-JrOjk .framer-wamg35 { --framer-text-wrap-override: balance; flex: 0 0 auto; height: auto; max-width: 680px; position: relative; width: 100%; }
+.framer-JrOjk .framer-1473t61-container, .framer-JrOjk .framer-v1bya3-container, .framer-JrOjk .framer-1jxxi85-container, .framer-JrOjk .framer-1yvvu6g-container, .framer-JrOjk .framer-mbsftv-container, .framer-JrOjk .framer-1w6ke8r-container, .framer-JrOjk .framer-1f6b5y2-container, .framer-JrOjk .framer-8h0cky-container { flex: 0 0 auto; height: auto; position: relative; width: auto; }
+.framer-JrOjk .framer-dfh0ur { place-content: center flex-start; align-items: center; display: flex; flex: 0 0 auto; flex-flow: wrap; gap: 16px; height: min-content; padding: 0px; position: relative; width: 100%; }
+.framer-JrOjk .framer-k6s4vp, .framer-JrOjk .framer-1e1mj2m, .framer-JrOjk .framer-ag13a8 { place-content: center flex-start; align-items: center; display: flex; flex: 0 0 auto; flex-flow: row; gap: 8px; height: min-content; padding: 0px; position: relative; width: min-content; }
+.framer-JrOjk .framer-xx3n9r, .framer-JrOjk .framer-1in5jhu, .framer-JrOjk .framer-7arc14 { --1m6trwb: 0; --21h8s6: var(--token-hTO6E1rtW); --pgex8v: 1.5; flex: 0 0 auto; height: auto; position: relative; width: 18px; }
+.framer-JrOjk .framer-1czwvju, .framer-JrOjk .framer-um1fb8 { background-color: var(--token-do6EYEoZx); flex: 0 0 auto; height: 16px; position: relative; width: 1px; }
+.framer-JrOjk .framer-n9blmb { place-content: flex-start; align-items: flex-start; background-color: var(--token-eaCuugw7P); border-radius: 20px; box-shadow: 0px 1px 2px 0px var(--token-iu6t4el50), 0px 12px 32px 0px var(--token-zqMAucsIC, rgba(17, 24, 39, 0.1)); display: flex; flex: 0 0 auto; flex-flow: column; gap: 0px; height: min-content; min-width: 360px; padding: 8px 24px; position: relative; width: 30%; will-change: var(--framer-will-change-effect-override, transform); }
+.framer-JrOjk .framer-vfg18b-container, .framer-JrOjk .framer-2fu4bt-container, .framer-JrOjk .framer-au4yo7-container, .framer-JrOjk .framer-12gqkri-container, .framer-JrOjk .framer-p87g9f-container, .framer-JrOjk .framer-4e7838-container { flex: 0 0 auto; height: auto; position: relative; width: 100%; }
+.framer-JrOjk .framer-k2bwjd, .framer-JrOjk .framer-owu38x { background-color: var(--token-Fw9uXaaxt); flex: 0 0 auto; height: 1px; position: relative; width: 100%; }
+.framer-kz06s .framer-styles-preset-1255xql:not(.rich-text-wrapper), .framer-kz06s .framer-styles-preset-1255xql.rich-text-wrapper h1 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: 'blwf' on, 'cv03' on, 'cv04' on, 'cv09' on, 'cv11' on; --framer-font-size: 70px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 60, "wght" 700, "SOFT" 0, "WONK" 0; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -0.02em; --framer-line-height: 1.15em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+.framer-JrOjk[data-border="true"]::after, .framer-JrOjk [data-border="true"]::after { content: ""; border-width: var(--border-top-width, 0) var(--border-right-width, 0) var(--border-bottom-width, 0) var(--border-left-width, 0); border-color: var(--border-color, none); border-style: var(--border-style, none); width: 100%; height: 100%; position: absolute; box-sizing: border-box; left: 0px; top: 0px; border-radius: inherit; corner-shape: inherit; pointer-events: none; }
+.framer-moZmm[data-border="true"]::after, .framer-moZmm [data-border="true"]::after { content: ""; border-width: var(--border-top-width, 0) var(--border-right-width, 0) var(--border-bottom-width, 0) var(--border-left-width, 0); border-color: var(--border-color, none); border-style: var(--border-style, none); width: 100%; height: 100%; position: absolute; box-sizing: border-box; left: 0px; top: 0px; border-radius: inherit; corner-shape: inherit; pointer-events: none; }
+
+@supports not (color:color(display-p3 1 1 1)) {
+  p.framer-text, div.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, li.framer-text, ol.framer-text, ul.framer-text, span.framer-text:not([data-text-fill]) { color: var(--framer-blockquote-text-color-rgb,var(--framer-blockquote-text-color,var(--framer-text-color-rgb,var(--framer-text-color,#000)))); -webkit-text-stroke-color: var(--framer-text-stroke-color-rgb,var(--framer-text-stroke-color,initial)); }
+}
+
+@supports (background:-webkit-named-image(i)) and (not (contain-intrinsic-size:inherit)) {
+  div.framer-text, p.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, ol.framer-text, ul.framer-text, li.framer-text, blockquote.framer-text, .framer-text.framer-image { display: var(--text-truncation-display-inline-for-safari-16,revert); }
+  div.framer-text::after, p.framer-text::after, h1.framer-text::after, h2.framer-text::after, h3.framer-text::after, h4.framer-text::after, h5.framer-text::after, h6.framer-text::after, ol.framer-text::after, ul.framer-text::after, li.framer-text::after, blockquote.framer-text::after, .framer-text.framer-image::after { content: var(--text-truncation-line-break-for-safari-16); white-space: pre; }
+}
+
+@media (max-width: 1239px) and (min-width: 1200px) {
+  .framer-kz06s .framer-styles-preset-1255xql:not(.rich-text-wrapper), .framer-kz06s .framer-styles-preset-1255xql.rich-text-wrapper h1 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 60px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 60, "wght" 700, "SOFT" 0, "WONK" 0; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -.02em; --framer-line-height: 1.15em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-kz06s .framer-styles-preset-1255xql:not(.rich-text-wrapper), .framer-kz06s .framer-styles-preset-1255xql.rich-text-wrapper h1 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: 'blwf' on, 'cv03' on, 'cv04' on, 'cv09' on, 'cv11' on; --framer-font-size: 60px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 60, "wght" 700, "SOFT" 0, "WONK" 0; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -0.02em; --framer-line-height: 1.15em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+}
+
+@media (max-width: 1199px) and (min-width: 810px) {
+  .framer-kz06s .framer-styles-preset-1255xql:not(.rich-text-wrapper), .framer-kz06s .framer-styles-preset-1255xql.rich-text-wrapper h1 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 48px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 60, "wght" 700, "SOFT" 0, "WONK" 0; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -.02em; --framer-line-height: 1.15em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-kz06s .framer-styles-preset-1255xql:not(.rich-text-wrapper), .framer-kz06s .framer-styles-preset-1255xql.rich-text-wrapper h1 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: 'blwf' on, 'cv03' on, 'cv04' on, 'cv09' on, 'cv11' on; --framer-font-size: 48px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 60, "wght" 700, "SOFT" 0, "WONK" 0; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -0.02em; --framer-line-height: 1.15em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+}
+
+@media (max-width: 809px) and (min-width: 0) {
+  .framer-kz06s .framer-styles-preset-1255xql:not(.rich-text-wrapper), .framer-kz06s .framer-styles-preset-1255xql.rich-text-wrapper h1 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 34px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 60, "wght" 700, "SOFT" 0, "WONK" 0; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -.02em; --framer-line-height: 1.15em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-34IA7 .framer-styles-preset-d4cb8c:not(.rich-text-wrapper), .framer-34IA7 .framer-styles-preset-d4cb8c.rich-text-wrapper h3 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 18px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 20, "wght" 700; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.3em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-34IA7 .framer-styles-preset-d4cb8c:not(.rich-text-wrapper), .framer-34IA7 .framer-styles-preset-d4cb8c.rich-text-wrapper h3 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 18px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 20, "wght" 700; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.3em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-34IA7 .framer-styles-preset-d4cb8c:not(.rich-text-wrapper), .framer-34IA7 .framer-styles-preset-d4cb8c.rich-text-wrapper h3 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 18px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 20, "wght" 700; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.3em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-34IA7 .framer-styles-preset-d4cb8c:not(.rich-text-wrapper), .framer-34IA7 .framer-styles-preset-d4cb8c.rich-text-wrapper h3 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 18px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 20, "wght" 700; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.3em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-34IA7 .framer-styles-preset-d4cb8c:not(.rich-text-wrapper), .framer-34IA7 .framer-styles-preset-d4cb8c.rich-text-wrapper h3 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 18px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 20, "wght" 700; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.3em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-34IA7 .framer-styles-preset-d4cb8c:not(.rich-text-wrapper), .framer-34IA7 .framer-styles-preset-d4cb8c.rich-text-wrapper h3 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 18px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 20, "wght" 700; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.3em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-34IA7 .framer-styles-preset-d4cb8c:not(.rich-text-wrapper), .framer-34IA7 .framer-styles-preset-d4cb8c.rich-text-wrapper h3 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 18px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 20, "wght" 700; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.3em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-34IA7 .framer-styles-preset-d4cb8c:not(.rich-text-wrapper), .framer-34IA7 .framer-styles-preset-d4cb8c.rich-text-wrapper h3 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 18px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 20, "wght" 700; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.3em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-34IA7 .framer-styles-preset-d4cb8c:not(.rich-text-wrapper), .framer-34IA7 .framer-styles-preset-d4cb8c.rich-text-wrapper h3 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 18px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 20, "wght" 700; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.3em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-34IA7 .framer-styles-preset-d4cb8c:not(.rich-text-wrapper), .framer-34IA7 .framer-styles-preset-d4cb8c.rich-text-wrapper h3 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 18px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 20, "wght" 700; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.3em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-34IA7 .framer-styles-preset-d4cb8c:not(.rich-text-wrapper), .framer-34IA7 .framer-styles-preset-d4cb8c.rich-text-wrapper h3 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 18px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 20, "wght" 700; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.3em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-34IA7 .framer-styles-preset-d4cb8c:not(.rich-text-wrapper), .framer-34IA7 .framer-styles-preset-d4cb8c.rich-text-wrapper h3 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 18px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 20, "wght" 700; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.3em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+}
+
+@media (max-width: 809px) and (min-width: 0px) {
+  .framer-34IA7 .framer-styles-preset-d4cb8c:not(.rich-text-wrapper), .framer-34IA7 .framer-styles-preset-d4cb8c.rich-text-wrapper h3 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: 'blwf' on, 'cv03' on, 'cv04' on, 'cv09' on, 'cv11' on; --framer-font-size: 18px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 20, "wght" 700; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.3em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-kz06s .framer-styles-preset-1255xql:not(.rich-text-wrapper), .framer-kz06s .framer-styles-preset-1255xql.rich-text-wrapper h1 { --framer-font-family: "Manrope Variable", "Manrope Variable Placeholder", sans-serif; --framer-font-family-bold: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-family-italic: "Inter", "Inter Placeholder", sans-serif; --framer-font-open-type-features: 'blwf' on, 'cv03' on, 'cv04' on, 'cv09' on, 'cv11' on; --framer-font-size: 34px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: "opsz" 60, "wght" 700, "SOFT" 0, "WONK" 0; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -0.02em; --framer-line-height: 1.15em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-gFCjdObmW); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+}
+
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .framer-JrOjk .framer-wud91e { place-content: flex-start; align-items: flex-start; flex-direction: column; gap: 32px; }
+  .framer-JrOjk .framer-1ciwrqw, .framer-JrOjk .framer-1m4j50c, .framer-JrOjk .framer-1xuiucw, .framer-JrOjk .framer-ldsb0s { width: 100%; }
+  .framer-JrOjk .framer-wamg35 { max-width: 60%; }
+  .framer-JrOjk .framer-n9blmb { align-content: center; align-items: center; flex-direction: row; max-width: 100%; min-width: 0px; padding: 32px 8px; width: 100%; }
+  .framer-JrOjk .framer-vfg18b-container, .framer-JrOjk .framer-2fu4bt-container, .framer-JrOjk .framer-au4yo7-container { flex: 1 0 0px; width: 1px; }
+  .framer-JrOjk .framer-k2bwjd, .framer-JrOjk .framer-owu38x { height: 180px; width: 1px; }
+}
+
+@media (max-width: 809.98px) {
+  .framer-JrOjk .framer-wud91e { place-content: flex-start; align-items: flex-start; flex-direction: column; gap: 28px; }
+  .framer-JrOjk .framer-1ciwrqw { gap: 28px; width: 100%; }
+  .framer-JrOjk .framer-dfh0ur { align-content: flex-start; align-items: flex-start; flex-direction: column; gap: 10px; }
+  .framer-JrOjk .framer-n9blmb { min-width: 0px; padding: 4px 20px; width: 100%; }
+}
+```
+
+## @font-face used
+```css
+@font-face { font-family: "Inter Variable"; src: url("https://framerusercontent.com/assets/mYcqTSergLb16PdbJJQMl9ebYm4.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+460-52F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: "Inter Variable"; src: url("https://framerusercontent.com/assets/ZRl8AlxwsX1m7xS1eJCiSPbztg.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: "Inter Variable"; src: url("https://framerusercontent.com/assets/nhSQpBRqFmXNUBY2p5SENQ8NplQ.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+1F00-1FFF; }
+
+@font-face { font-family: "Inter Variable"; src: url("https://framerusercontent.com/assets/DYHjxG0qXjopUuruoacfl5SA.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+370-3FF; }
+
+@font-face { font-family: "Inter Variable"; src: url("https://framerusercontent.com/assets/s7NH6sl7w4NU984r5hcmo1tPSYo.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+100-24F, U+259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Inter Variable"; src: url("https://framerusercontent.com/assets/7lw0VWkeXrGYJT05oB3DsFy8BaY.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Inter Variable"; src: url("https://framerusercontent.com/assets/wx5nfqEgOXnxuFaxB0Mn9OhmcZA.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/DpPBYI0sL4fYLgAkX8KXOPVt7c.woff2"); font-display: swap; font-style: normal; font-weight: 700; unicode-range: U+460-52F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/4RAEQdEOrcnDkhHiiCbJOw92Lk.woff2"); font-display: swap; font-style: normal; font-weight: 700; unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/1K3W8DizY3v4emK8Mb08YHxTbs.woff2"); font-display: swap; font-style: normal; font-weight: 700; unicode-range: U+1F00-1FFF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/tUSCtfYVM1I1IchuyCwz9gDdQ.woff2"); font-display: swap; font-style: normal; font-weight: 700; unicode-range: U+370-3FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/VgYFWiwsAC5OYxAycRXXvhze58.woff2"); font-display: swap; font-style: normal; font-weight: 700; unicode-range: U+100-24F, U+259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/syRNPWzAMIrcJ3wIlPIP43KjQs.woff2"); font-display: swap; font-style: normal; font-weight: 700; unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/GIryZETIX4IFypco5pYZONKhJIo.woff2"); font-display: swap; font-style: normal; font-weight: 700; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/H89BbHkbHDzlxZzxi8uPzTsp90.woff2"); font-display: swap; font-style: italic; font-weight: 700; unicode-range: U+460-52F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/u6gJwDuwB143kpNK1T1MDKDWkMc.woff2"); font-display: swap; font-style: italic; font-weight: 700; unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/43sJ6MfOPh1LCJt46OvyDuSbA6o.woff2"); font-display: swap; font-style: italic; font-weight: 700; unicode-range: U+1F00-1FFF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/wccHG0r4gBDAIRhfHiOlq6oEkqw.woff2"); font-display: swap; font-style: italic; font-weight: 700; unicode-range: U+370-3FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/WZ367JPwf9bRW6LdTHN8rXgSjw.woff2"); font-display: swap; font-style: italic; font-weight: 700; unicode-range: U+100-24F, U+259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/ia3uin3hQWqDrVloC1zEtYHWw.woff2"); font-display: swap; font-style: italic; font-weight: 700; unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/2A4Xx7CngadFGlVV4xrO06OBHY.woff2"); font-display: swap; font-style: italic; font-weight: 700; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/CfMzU8w2e7tHgF4T4rATMPuWosA.woff2"); font-display: swap; font-style: italic; font-weight: 400; unicode-range: U+460-52F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/867QObYax8ANsfX4TGEVU9YiCM.woff2"); font-display: swap; font-style: italic; font-weight: 400; unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/Oyn2ZbENFdnW7mt2Lzjk1h9Zb9k.woff2"); font-display: swap; font-style: italic; font-weight: 400; unicode-range: U+1F00-1FFF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/cdAe8hgZ1cMyLu9g005pAW3xMo.woff2"); font-display: swap; font-style: italic; font-weight: 400; unicode-range: U+370-3FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/DOfvtmE1UplCq161m6Hj8CSQYg.woff2"); font-display: swap; font-style: italic; font-weight: 400; unicode-range: U+100-24F, U+259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/pKRFNWFoZl77qYCAIp84lN1h944.woff2"); font-display: swap; font-style: italic; font-weight: 400; unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/tKtBcDnBMevsEEJKdNGhhkLzYo.woff2"); font-display: swap; font-style: italic; font-weight: 400; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/5vvr9Vy74if2I6bQbJvbw7SY1pQ.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+460-52F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/EOr0mi4hNtlgWNn9if640EZzXCo.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/Y9k9QrlZAqio88Klkmbd8VoMQc.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+1F00-1FFF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/OYrD2tBIBPvoJXiIHnLoOXnY9M.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+370-3FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/JeYwfuaPfZHQhEG8U5gtPDZ7WQ.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+100-24F, U+259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/b6Y37FthZeALduNqHicBT6FutY.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "Manrope Variable"; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/6KNUAYMK3PTPQA22366IWF5JUVT35NZ3/E4CLT6PE4W64IV56BHAWFRZFLHPZIXFF/DEPNXL2T77QGX4DXZAN3G53TXHO2JEFP.woff2"); font-display: swap; font-style: normal; font-weight: 400; }
+
+@font-face { font-family: Manrope; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/NGBUP45ES3F7RD5XGKPEDJ6QEPO4TMOK/EXDVWJ2EDDVVV65UENMX33EDDYBX6OF7/6P4FPMFQH7CCC7RZ4UU4NKSGJ2RLF7V5.woff2"); font-display: swap; font-style: normal; font-weight: 700; }
+
+@font-face { font-family: Manrope; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/7EWHG4AMROQSXDCQTDPGBVASATB7CED2/TJSQTK5FHJ2MYKML5IXF2G6YTGFJLTYL/K4ZMLVLHYIFVTTTWGVOTVGOFUUX7NVGI.woff2"); font-display: swap; font-style: normal; font-weight: 800; }
+
+@font-face { font-family: Manrope; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/6U2SGH566NSNERG6RGEV3DSNEK7DL2RF/JRDYRKMSAW2H35IWEQIPL67HAJQ35MG5/JNU3GNMUBPWW6V6JTED3S27XL5HN7NM5.woff2"); font-display: swap; font-style: normal; font-weight: 600; }
+
+@font-face { font-family: "Inter Variable Placeholder"; src: local("Arial"); ascent-override: 89.79%; descent-override: 22.36%; line-gap-override: 0%; size-adjust: 107.89%; }
+
+@font-face { font-family: "Inter Placeholder"; src: local("Arial"); ascent-override: 89.79%; descent-override: 22.36%; line-gap-override: 0%; size-adjust: 107.89%; }
+
+@font-face { font-family: "Manrope Variable Placeholder"; src: local("Arial"); ascent-override: 102.74%; descent-override: 28.91%; line-gap-override: 0%; size-adjust: 103.76%; }
+```
+
+## Computed styles of the root element (reference)
+```css
+align-content: flow-end;
+align-items: flow-end;
+bottom: 0px;
+box-sizing: border-box;
+display: flex;
+flex-shrink: 0;
+font-family: sans-serif;
+font-size: 12px;
+height: 448.5px;
+justify-content: space-between;
+left: 0px;
+max-inline-size: 1440px;
+max-width: 1440px;
+min-block-size: auto;
+min-height: auto;
+min-inline-size: auto;
+min-width: auto;
+position: relative;
+right: 0px;
+top: 0px;
+width: 1408.8px;
+z-index: 1;
+--token-yAAVEA_ch: #1118273d;
+--token-wpyHnGQQ9: #1118273d;
+--framer-will-change-filter-override: none;
+--token-qXITKiD47: #f3f1ea;
+--token-x2cpQZAZQ: #11212ce0;
+--token-VQGFWRyN5: #ffffffb8;
+--token-ZMDRfMQOU: #d7dfd8;
+--token-EU_sMPrGg: #f3f1ea;
+--framer-will-change-override: none;
+--token-btEl7gVzU: #1e3a4c;
+--token-Rc9EGSStz: #1118271f;
+--token-DXvoQ1wzV: #1e3a4c;
+--token-zqMAucsIC: #1118271a;
+--token-J2fGRMRX7: #cfe9d6;
+--token-eaCuugw7P: #fff;
+--token-wNUQoI5gu: #11212c26;
+--token-vCGfmZCIT: #f3f1ea29;
+--token-hMA_7AdvS: #f8f5ee;
+--token-66b3c5b7-a9b9-45fa-9619-1da82cdb8eeb: #000;
+--token-zBsElWgma: #b8652e;
+--token-YXQ7orvlU: #fff;
+--token-Fw9uXaaxt: #243d4b1f;
+--token-AXJzzuFwl: #fef6ef;
+--token-f7U6qKPu7: #a12a0624;
+--token-xOwH7WsJI: #4b5563;
+--token-FqjaCnfm9: #1e4d3a;
+--token-iu6t4el50: #1118270f;
+--token-YHbUMFrX6: #6b7280;
+--token-e8FJXuxAt: #8fd1a6;
+--token-w9v1x7Pxz: #1f2023;
+--token-hM4lRu9aO: #fcddc7;
+--token-xhw6ZyIRI: #14201a;
+--token-Q7_vj7ZgN: #fdebdf;
+--token-oMoEhoCtJ: #ffffffb8;
+--token-cjdzZd_rc: #f3f1eaad;
+--token-hTO6E1rtW: #fff;
+--token-gFCjdObmW: #1e3a4c;
+--token-okJ16vLuI: #11212c9e;
+--one-if-corner-shape-supported: 1;
+--token-qlipAAyWK: #1118270f;
+--token-z_K7k4Kch: #58665e;
+--token-TPEZLhlZ5: #121a16;
+--token-CcZ7cfmG4: #14201a1f;
+--token-u46bxFuA7: #132836;
+--token-do6EYEoZx: #ffffff29;
+--token-PqZcIvlRc: #b04100;
+--token-BKdbN4oaT: #36373c;
+--token-DhZYB5X5c: #b8652e47;
+--token-LA8xs7mfc: #d98b50;
+--token-UMkRgOb8L: #da6828;
+--token-DmhMrDi4w: #fff;
+--framer-aspect-ratio-supported: auto;
+--token-w_7bITqiA: #0f2a20;
+--token-vCZhT973m: #f8f4ee;
+```
+
+## Fonts
+Font stacks in use: sans-serif | "Inter Variable", "Inter Variable Placeholder", sans-serif | "Manrope Variable", "Manrope Variable Placeholder", sans-serif
+
+
+## Assets
+Images: none
+

@@ -1,0 +1,433 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Core Brisa palette tokens */
+  --color-bone: #f3f1ea;
+  --color-cream: #f8f4ee;
+  --color-cream-alt: #f8f5ee;
+  --color-surface: #ffffff;
+  --color-pine: #0f2a20;
+  --color-ink: #121a16;
+  --color-ink-deep: #14201a;
+  --color-sage: #58665e;
+  --color-emerald: #1e4d3a;
+  --color-mint-pale: #cfe9d6;
+  --color-mint: #8fd1a6;
+  --color-steel: #1e3a4c;
+  --color-divider: #d7dfd8;
+  --color-line-dark: rgba(20, 32, 26, 0.12);
+  --color-line-light: rgba(243, 241, 234, 0.16);
+  --color-bone-muted: rgba(243, 241, 234, 0.72);
+
+  /* Rendered screenshot accent harmonization (terracotta orange CTAs & highlights) */
+  --color-accent: #e86a1f;
+  --color-accent-hover: #d45a14;
+  --color-accent-soft: #fff1e7;
+  --color-accent-border: #f3cbb2;
+
+  /* Typography */
+  --font-display: var(--font-manrope), "Manrope", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+
+  /* Exact Framer breakpoint seams */
+  --breakpoint-xs: 340px;
+  --breakpoint-sm: 400px;
+  --breakpoint-md: 600px;
+  --breakpoint-tablet: 810px;
+  --breakpoint-desktop: 1200px;
+  --breakpoint-wide: 1440px;
+}
+
+:root {
+  --token-EU_sMPrGg: #f3f1ea;
+  --token-YXQ7orvlU: #ffffff;
+  --token-w_7bITqiA: #0f2a20;
+  --token-TPEZLhlZ5: #121a16;
+  --token-xhw6ZyIRI: #14201a;
+  --token-z_K7k4Kch: #58665e;
+  --token-qXITKiD47: #f3f1ea;
+  --token-cjdzZd_rc: #f3f1eaad;
+  --token-FqjaCnfm9: #1e4d3a;
+  --token-J2fGRMRX7: #cfe9d6;
+  --token-e8FJXuxAt: #8fd1a6;
+  --token-CcZ7cfmG4: #14201a1f;
+  --token-vCGfmZCIT: #f3f1ea29;
+  --token-vCZhT973m: #f8f4ee;
+  --token-hMA_7AdvS: #f8f5ee;
+  --token-DXvoQ1wzV: #1e3a4c;
+  --token-ZMDRfMQOU: #d7dfd8;
+  --token-x2cpQZAZQ: #11212ce0;
+  --token-okJ16vLuI: #11212c9e;
+  --token-wNUQoI5gu: #11212c26;
+  --token-btEl7gVzU: #1e3a4c;
+  --token-gFCjdObmW: #1e3a4c;
+  --token-UMkRgOb8L: #da6828;
+  --token-LA8xs7mfc: #d98b50;
+  --token-Q7_vj7ZgN: #fdebdf;
+  --token-Fw9uXaaxt: #243d4b1f;
+  --token-do6EYEoZx: #ffffff29;
+  --token-xOwH7WsJI: #4b5563;
+  --token-iu6t4el50: #1118270f;
+  --token-zqMAucsIC: #1118271a;
+  --token-VQGFWRyN5: #ffffffb8;
+  --token-YHbUMFrX6: #6b7280;
+  --token-hTO6E1rtW: #ffffff;
+  --hero-parallax: 0px;
+}
+
+html {
+  scroll-padding-top: 88px;
+}
+
+body {
+  background-color: var(--token-EU_sMPrGg);
+  color: var(--token-TPEZLhlZ5);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-manrope), "Manrope", system-ui, sans-serif;
+  letter-spacing: -0.03em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Exact Brisa HVAC container rhythm (1328px at 1440px viewport, 1440px max on wide screens) */
+.brisa-shell {
+  width: 100%;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 600px) {
+  .brisa-shell {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 810px) {
+  .brisa-shell {
+    padding-inline: 2rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .brisa-shell {
+    padding-inline: 3.5rem; /* 56px exact Brisa panel gutter */
+  }
+}
+
+.brisa-inner {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+}
+
+/* Marquee edge fade */
+.mask-fade-x {
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 10%,
+    black 90%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 10%,
+    black 90%,
+    transparent 100%
+  );
+}
+
+/* Subtle native scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, 20px, 0);
+  transition:
+    opacity 600ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  will-change: auto;
+}
+
+/* Hero gentle scroll parallax */
+.hero-parallax-frame {
+  transform: translate3d(0, var(--hero-parallax, 0px), 0);
+  transition: transform 80ms linear;
+}
+
+/* FAQ accordion CSS grid transition */
+.faq-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faq-panel[data-open="true"] {
+  grid-template-rows: 1fr;
+}
+
+.faq-panel-inner {
+  overflow: hidden;
+}
+
+/* Utility eyebrow square marker */
+.eyebrow-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.6875rem;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--token-z_K7k4Kch);
+}
+
+.eyebrow-dot {
+  display: inline-block;
+  width: 0.375rem;
+  height: 0.375rem;
+  border-radius: 2px;
+  background-color: #e86a1f;
+  flex-shrink: 0;
+}
+
+/* Subtle editorial photo zoom */
+.photo-zoom {
+  transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover .photo-zoom {
+  transform: scale(1.03);
+}
+
+/* Focus outline standard */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #1e4d3a;
+  outline-offset: 2px;
+}
+
+/* Exact 810px / 809px seam helpers */
+@media (max-width: 809px) {
+  .desktop-only-nav {
+    display: none !important;
+  }
+  .mobile-only-nav {
+    display: inline-flex !important;
+  }
+}
+
+@media (min-width: 810px) {
+  .desktop-only-nav {
+    display: flex !important;
+  }
+  .mobile-only-nav {
+    display: none !important;
+  }
+}
+
+@keyframes pulse-mint {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(0.92);
+  }
+}
+
+.animate-pulse-mint {
+  animation: pulse-mint 2.2s ease-in-out infinite;
+}
+
+/* Exact Brisa home-2 hero gradient overlay across desktop, tablet, and mobile seams */
+.brisa-hero-overlay {
+  background: linear-gradient(
+    90deg,
+    var(--token-x2cpQZAZQ) 0%,
+    var(--token-okJ16vLuI) 32%,
+    var(--token-wNUQoI5gu) 56%,
+    var(--token-wNUQoI5gu) 100%
+  );
+}
+
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .brisa-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      var(--token-x2cpQZAZQ) 0%,
+      var(--token-okJ16vLuI) 45%,
+      var(--token-wNUQoI5gu) 78%,
+      var(--token-wNUQoI5gu) 100%
+    );
+  }
+}
+
+@media (max-width: 809.98px) {
+  .brisa-hero-overlay {
+    background: var(--token-okJ16vLuI);
+  }
+}
+
+/* Fluid Manrope display H1 sizing (32px at 320px -> 48px at 810px -> 70px at 1536px) */
+.brisa-hero-h1 {
+  font-family: var(--font-manrope), "Manrope", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: clamp(2rem, 1.35rem + 3.2vw, 4.375rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+/* Exact Brisa HVAC Why Panel typography & brands ticker fade mask */
+.mask-fade-brands {
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0) 0%,
+    #000 10%,
+    #000 90%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  mask-image: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0) 0%,
+    #000 10%,
+    #000 90%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+
+@keyframes brand-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.brand-marquee-track {
+  display: flex;
+  width: max-content;
+  align-items: center;
+  will-change: transform;
+  animation: brand-marquee 22s linear infinite;
+}
+
+.mask-fade-brands:hover .brand-marquee-track,
+.mask-fade-brands:focus-within .brand-marquee-track {
+  animation-play-state: paused;
+}
+
+/* Fluid section H2 (28px at 320px-390px -> ~34px at 810px -> 44px at 1536px) */
+.brisa-why-h2 {
+  font-family: var(--font-manrope), "Manrope", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.75rem, 1.41rem + 1.4vw, 2.75rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+  color: #1e3a4c;
+}
+
+/* Fluid stat callout (32px -> 48px) */
+.brisa-stat-value {
+  font-family: var(--font-manrope), "Manrope", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: clamp(2rem, 1.66rem + 1.4vw, 3rem);
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+/* Fluid card H3 (18px -> 20px) */
+.brisa-why-h3 {
+  font-family: var(--font-manrope), "Manrope", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.125rem, 1.07rem + 0.22vw, 1.25rem);
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+/* Fluid lead body copy (16px -> 20px) */
+.brisa-lead {
+  font-size: clamp(1rem, 0.92rem + 0.35vw, 1.25rem);
+  line-height: 1.6;
+}
+
+/* Fluid card title (24px -> 32px) */
+.brisa-card-title {
+  font-size: clamp(1.5rem, 1.32rem + 0.7vw, 2rem);
+  line-height: 1.15;
+}
+
+/* Fluid offer price headline (28px -> 44px) */
+.brisa-offer-price {
+  font-size: clamp(1.75rem, 1.41rem + 1.4vw, 2.75rem);
+  line-height: 1.12;
+}
+
+/* Fluid booking phone/email link (20px at 320px -> 30px at desktop) */
+.brisa-contact-link {
+  font-size: clamp(1.25rem, 1.05rem + 0.8vw, 1.875rem);
+  line-height: 1.15;
+}
+
+/* Fluid process step number (32px -> 48px) */
+.brisa-step-num {
+  font-size: clamp(2rem, 1.66rem + 1.4vw, 3rem);
+  line-height: 1;
+}
+
+.brisa-step-h3 {
+  letter-spacing: 0;
+}
+
+.brisa-badge-h3 {
+  letter-spacing: 0;
+}
+
+.brisa-card-h3 {
+  letter-spacing: -0.02em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .hero-parallax-frame {
+    transform: none !important;
+    transition: none !important;
+  }
+  .faq-panel {
+    transition: none !important;
+  }
+  .photo-zoom,
+  .group:hover .photo-zoom {
+    transition: none !important;
+    transform: none !important;
+  }
+  .animate-pulse-mint {
+    animation: none !important;
+  }
+}
